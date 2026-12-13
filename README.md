@@ -1,4 +1,10 @@
-# DelAgua Clean Cooking Analytics
+# Clean cooking adoption in Rwanda
+
+[Explore the analysis notebook](delegua_analytics.ipynb) · [Review the data table](delagua_stove_data.csv)
+
+Start with the adoption outcome and household characteristics, then compare model errors across classes. The observed associations can inform follow-up research. They cannot establish the effect of an intervention.
+
+**Map reproduction.** The notebook expects a nested directory for district boundaries. The repository includes a standalone `.shp` file. Obtain the corresponding `.shx`, `.dbf` and projection information from the same boundary release, keep the matching files together and update the notebook path before running the mapping cells.
 
 **Machine Learning Analysis of Clean Cooking Adoption Patterns in Rwanda**
 
